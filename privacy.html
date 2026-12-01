@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <script>
+    try {
+      const savedAnalyticsChoice = localStorage.getItem("automate-ai-analytics-consent-v1");
+      if (savedAnalyticsChoice === "accepted" || savedAnalyticsChoice === "rejected") {
+        document.documentElement.dataset.analyticsConsent = savedAnalyticsChoice;
+      }
+    } catch (error) {
+      // Keep the consent banner visible when browser storage is unavailable.
+    }
+  </script>
+  <title>Privacy &amp; Cookie Policy | Automate AI</title>
+  <meta name="description" content="Learn how Automate AI handles contact form submissions, Google Analytics consent, cookies, and your privacy choices.">
+  <link rel="canonical" href="https://yucef.dev/privacy.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="analytics-consent.js" defer></script>
+  <script src="privacy.js" defer></script>
+</head>
+<body class="policy-body">
+  <div class="page-glow page-glow-one"></div>
+  <header class="policy-header">
+    <a class="brand" href="index.html" aria-label="Automate AI home">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span>automate<span class="brand-ai">.ai</span></span>
+    </a>
+    <label class="language-select">
+      <span class="sr-only">Page language</span>
+      <select id="policy-language-select" aria-label="Page language">
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="ar">عربي</option>
+      </select>
+    </label>
+  </header>
+
+  <main class="policy-page">
+    <a class="policy-back-link" href="index.html">← <span data-policy-ui="back">Back to Automate AI</span></a>
+    <article class="policy-language-content" data-policy-language="en">
+      <p class="eyebrow policy-eyebrow">YOUR PRIVACY</p>
+      <h1>Privacy &amp; Cookie Policy</h1>
+      <p class="policy-updated">Last updated: December 1, 2026</p>
+      <p>This policy explains what information is handled when you visit yucef.dev, contact Automate AI, or choose to enable Google Analytics. The site does not send contact form details to Google Analytics.</p>
+
+      <section>
+        <h2>Information you provide</h2>
+        <p>If you submit the contact form, the details you enter—including your name, email address, selected service, phone number, and message—are sent to Formspree using its form service. The phone number is submitted in international E.164 format. Formspree processes the submission and may forward it to the site operator by email. This only happens when you choose to submit the form. See <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree's privacy policy</a> for its handling and retention practices.</p>
+        <p>The newsletter form currently displays a local confirmation only; it does not transmit or store the email address.</p>
+      </section>
+
+      <section>
+        <h2>Google Analytics 4 — optional</h2>
+        <p>Google Analytics is not loaded and no Analytics data is sent unless you explicitly select <strong>Accept</strong>. If you reject, the Analytics tag is not loaded. You can later change your choice using <strong>Cookie settings</strong> in the site footer.</p>
+        <p>After consent, this site sends the following configured Google Analytics 4 custom events (measurement ID G-7TQ72MQY3Y): <code>whatsapp_click</code>, <code>email_click</code>, <code>generate_lead</code> (only after Formspree confirms a successful submission), <code>demo_started</code>, <code>demo_completed</code>, and <code>service_requested</code>. No event includes names, email addresses, phone numbers, form contents, or other information entered by visitors. Automatic page-view reporting is disabled. Google Analytics may also collect standard technical and session events as described below.</p>
+        <p>As part of providing Analytics, Google may process online identifiers and cookie values, browser and device details, interaction/session information, and an approximate location derived from network information. Google handles this data under its own terms and policies, including its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>. Data retention is controlled by the Google Analytics property settings.</p>
+      </section>
+
+      <section>
+        <h2>Cookies and browser storage</h2>
+        <p>The site stores your Analytics choice and language preference in browser local storage. This storage is not used to send Analytics data. If you accept, Google Analytics may set first-party Analytics cookies (such as <code>_ga</code> and related <code>_ga_*</code> cookies) to distinguish visits and sessions. These Analytics cookies are not set by this site before consent.</p>
+        <p>You can withdraw consent at any time through <strong>Cookie settings</strong>. The site then records your choice, updates the Analytics consent state, stops sending the listed events, and removes accessible Google Analytics cookies.</p>
+      </section>
+
+      <section>
+        <h2>Other third-party services</h2>
+        <p>The site requests font files from Google Fonts and the international phone input library from jsDelivr. These requests are separate from Google Analytics and may expose basic connection information, such as your IP address and browser headers, to those providers. Formspree receives contact details only when you submit the contact form. The interactive portfolio demonstrations use fictional sample data and do not contact external services.</p>
+      </section>
+
+      <section>
+        <h2>Your choices and privacy requests</h2>
+        <p>You can accept or reject Analytics, and you can change or withdraw that choice through the site's Cookie settings. You can also manage or clear cookies and local storage in your browser. For questions or requests about information submitted through the contact form, use the <a href="index.html#contact">contact form</a>; the site does not publish additional legal or contact details here.</p>
+      </section>
+    </article>
+
+    <article class="policy-language-content" data-policy-language="fr" hidden>
+      <p class="eyebrow policy-eyebrow">VOTRE VIE PRIVÉE</p>
+      <h1>Politique de confidentialité et de cookies</h1>
+      <p class="policy-updated">Dernière mise à jour : 1 décembre 2026</p>
+      <p>Cette politique explique quelles informations sont traitées lorsque vous consultez yucef.dev, contactez Automate AI ou choisissez d’activer Google Analytics. Les données du formulaire de contact ne sont pas envoyées à Google Analytics.</p>
+
+      <section>
+        <h2>Informations que vous fournissez</h2>
+        <p>Si vous envoyez le formulaire de contact, les informations saisies — notamment votre nom, votre adresse e-mail, le service choisi, votre numéro de téléphone et votre message — sont transmises à Formspree via son service de formulaires. Le numéro est envoyé au format international E.164. Formspree traite la demande et peut la transmettre par e-mail à l’exploitant du site. Cela ne se produit que si vous choisissez d’envoyer le formulaire. Consultez la <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">politique de confidentialité de Formspree</a> pour ses pratiques de traitement et de conservation.</p>
+        <p>Le formulaire d’inscription à la newsletter affiche actuellement une confirmation locale ; l’adresse e-mail n’est ni transmise ni enregistrée.</p>
+      </section>
+
+      <section>
+        <h2>Google Analytics 4 — facultatif</h2>
+        <p>Google Analytics n’est pas chargé et aucune donnée Analytics n’est envoyée tant que vous n’avez pas explicitement choisi <strong>Accepter</strong>. En cas de refus, la balise Analytics n’est pas chargée. Vous pouvez modifier votre choix à tout moment avec le lien <strong>Paramètres des cookies</strong> en bas du site.</p>
+        <p>Après votre accord, ce site envoie les événements personnalisés Google Analytics 4 configurés suivants (ID de mesure G-7TQ72MQY3Y) : <code>whatsapp_click</code>, <code>email_click</code>, <code>generate_lead</code> (uniquement après confirmation de réussite par Formspree), <code>demo_started</code>, <code>demo_completed</code> et <code>service_requested</code>. Aucun événement ne contient de nom, d’adresse e-mail, de numéro de téléphone, de contenu de formulaire ni d’autre information saisie par les visiteurs. Le suivi automatique des pages consultées est désactivé. Google Analytics peut également collecter des événements techniques et de session standard, comme décrit ci-dessous.</p>
+        <p>Pour fournir Analytics, Google peut traiter des identifiants en ligne et des valeurs de cookies, des informations sur le navigateur et l’appareil, des données d’interaction et de session, ainsi qu’une localisation approximative déduite des informations réseau. Google traite ces données selon ses propres conditions et règles, notamment sa <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">politique de confidentialité</a>. La durée de conservation dépend des paramètres de la propriété Google Analytics.</p>
+      </section>
+
+      <section>
+        <h2>Cookies et stockage dans le navigateur</h2>
+        <p>Le site enregistre votre choix Analytics et votre préférence linguistique dans le stockage local du navigateur. Ce stockage n’envoie pas de données Analytics. Si vous acceptez, Google Analytics peut créer des cookies Analytics propriétaires (tels que <code>_ga</code> et les cookies associés <code>_ga_*</code>) pour distinguer les visites et les sessions. Le site ne crée pas ces cookies Analytics avant votre accord.</p>
+        <p>Vous pouvez retirer votre consentement à tout moment via <strong>Paramètres des cookies</strong>. Le site enregistre alors votre choix, met à jour l’état de consentement Analytics, cesse d’envoyer les événements listés et supprime les cookies Google Analytics accessibles.</p>
+      </section>
+
+      <section>
+        <h2>Autres services tiers</h2>
+        <p>Le site demande des fichiers de polices à Google Fonts et la bibliothèque de saisie téléphonique internationale à jsDelivr. Ces requêtes sont indépendantes de Google Analytics et peuvent transmettre à ces fournisseurs des informations de connexion de base, comme votre adresse IP et les en-têtes du navigateur. Formspree reçoit les coordonnées uniquement lorsque vous envoyez le formulaire de contact. Les démonstrations interactives utilisent des données fictives et ne contactent aucun service externe.</p>
+      </section>
+
+      <section>
+        <h2>Vos choix et demandes relatives à la vie privée</h2>
+        <p>Vous pouvez accepter ou refuser Analytics, puis modifier ou retirer votre choix via les paramètres de cookies du site. Vous pouvez également gérer ou supprimer les cookies et le stockage local dans votre navigateur. Pour toute question ou demande concernant les informations envoyées via le formulaire, utilisez le <a href="index.html#contact">formulaire de contact</a> ; aucun autre détail juridique ou de contact n’est publié ici.</p>
+      </section>
+    </article>
+
+    <article class="policy-language-content" data-policy-language="ar" dir="rtl" hidden>
+      <p class="eyebrow policy-eyebrow">خصوصيتك</p>
+      <h1>سياسة الخصوصية وملفات تعريف الارتباط</h1>
+      <p class="policy-updated">آخر تحديث: 1 ديسمبر 2026</p>
+      <p>توضح هذه السياسة المعلومات التي تتم معالجتها عند زيارة yucef.dev أو التواصل مع Automate AI أو اختيار تفعيل Google Analytics. لا تُرسل بيانات نموذج التواصل إلى Google Analytics.</p>
+
+      <section>
+        <h2>المعلومات التي تقدمها</h2>
+        <p>عند إرسال نموذج التواصل، تُرسل المعلومات التي تدخلها — ومنها الاسم والبريد الإلكتروني والخدمة المختارة ورقم الهاتف والرسالة — إلى Formspree عبر خدمة النماذج. يُرسل رقم الهاتف بالتنسيق الدولي E.164. تعالج Formspree الطلب وقد تحيله إلى مشغل الموقع عبر البريد الإلكتروني. لا يحدث ذلك إلا عند اختيارك إرسال النموذج. راجع <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Formspree</a> لمعرفة ممارساتها في المعالجة والاحتفاظ بالبيانات.</p>
+        <p>يعرض نموذج النشرة البريدية حاليًا تأكيدًا محليًا فقط؛ ولا يرسل عنوان البريد الإلكتروني أو يخزنه.</p>
+      </section>
+
+      <section>
+        <h2>Google Analytics 4 — اختياري</h2>
+        <p>لا يتم تحميل Google Analytics ولا إرسال بيانات إليه ما لم تختر <strong>موافقة</strong> صراحةً. عند الرفض، لا يتم تحميل علامة Analytics. يمكنك تغيير اختيارك لاحقًا عبر <strong>إعدادات ملفات تعريف الارتباط</strong> في تذييل الموقع.</p>
+        <p>بعد الموافقة، يرسل هذا الموقع أحداث Google Analytics 4 المخصصة والمهيأة التالية (معرّف القياس G-7TQ72MQY3Y): <code>whatsapp_click</code> و<code>email_click</code> و<code>generate_lead</code> (بعد تأكيد Formspree نجاح الإرسال فقط) و<code>demo_started</code> و<code>demo_completed</code> و<code>service_requested</code>. لا يتضمن أي حدث أسماء أو عناوين بريد إلكتروني أو أرقام هواتف أو محتوى النماذج أو معلومات أخرى يدخلها الزوار. تم تعطيل الإبلاغ التلقائي عن مشاهدات الصفحات. وقد تجمع Google Analytics أيضًا أحداثًا تقنية وأحداث جلسات قياسية كما هو موضح أدناه.</p>
+        <p>قد تعالج Google، عند تقديم Analytics، معرّفات الإنترنت وقيم ملفات تعريف الارتباط ومعلومات المتصفح والجهاز ومعلومات التفاعل والجلسات وموقعًا تقريبيًا مستنتجًا من معلومات الشبكة. وتعالج Google هذه البيانات وفق شروطها وسياساتها، ومنها <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة الخصوصية</a>. تحدد إعدادات موقع Google Analytics مدة الاحتفاظ بالبيانات.</p>
+      </section>
+
+      <section>
+        <h2>ملفات تعريف الارتباط والتخزين في المتصفح</h2>
+        <p>يحفظ الموقع اختيار Analytics وتفضيل اللغة في التخزين المحلي للمتصفح. لا يُستخدم هذا التخزين لإرسال بيانات Analytics. عند الموافقة، قد تنشئ Google Analytics ملفات تعريف ارتباط خاصة بها، مثل <code>_ga</code> وملفات <code>_ga_*</code> المرتبطة بها، للتمييز بين الزيارات والجلسات. لا ينشئ الموقع ملفات Analytics هذه قبل الموافقة.</p>
+        <p>يمكنك سحب موافقتك في أي وقت عبر <strong>إعدادات ملفات تعريف الارتباط</strong>. عندها يحفظ الموقع اختيارك ويحدّث حالة الموافقة في Analytics ويتوقف عن إرسال الأحداث المذكورة ويحذف ملفات Google Analytics المتاحة.</p>
+      </section>
+
+      <section>
+        <h2>خدمات الجهات الخارجية الأخرى</h2>
+        <p>يطلب الموقع ملفات الخطوط من Google Fonts ومكتبة إدخال أرقام الهاتف الدولية من jsDelivr. هذه الطلبات منفصلة عن Google Analytics وقد تكشف لهذين المزوّدين معلومات اتصال أساسية، مثل عنوان IP وترويسات المتصفح. لا تتلقى Formspree بيانات التواصل إلا عند إرسال النموذج. تستخدم العروض التفاعلية بيانات افتراضية ولا تتصل بخدمات خارجية.</p>
+      </section>
+
+      <section>
+        <h2>خياراتك وطلبات الخصوصية</h2>
+        <p>يمكنك الموافقة على Analytics أو رفضه، ثم تغيير اختيارك أو سحبه عبر إعدادات ملفات تعريف الارتباط. ويمكنك أيضًا إدارة ملفات تعريف الارتباط والتخزين المحلي أو مسحهما من المتصفح. للأسئلة أو الطلبات المتعلقة بالمعلومات المرسلة عبر النموذج، استخدم <a href="index.html#contact">نموذج التواصل</a>؛ لا ينشر الموقع تفاصيل قانونية أو معلومات اتصال إضافية هنا.</p>
+      </section>
+    </article>
+    <footer class="policy-footer">
+      <a href="index.html">Automate AI</a>
+      <a href="#cookie-settings" id="cookie-settings-link">Cookie settings</a>
+    </footer>
+  </main>
+  <aside class="cookie-banner" id="cookie-consent-banner" role="region" aria-label="Privacy choices">
+    <div class="cookie-banner-copy">
+      <h2 data-cookie-title>Your privacy, your choice</h2>
+      <p data-cookie-description>Allow Google Analytics to collect limited, cookie-based usage information so we can understand how the site is used. Contact form details are never sent to Analytics.</p>
+      <a class="cookie-policy-link" href="privacy.html" data-cookie-policy>Privacy &amp; cookies</a>
+    </div>
+    <div class="cookie-banner-actions">
+      <button class="cookie-action cookie-accept" type="button" data-cookie-accept>Accept</button>
+      <button class="cookie-action cookie-reject" type="button" data-cookie-reject>Reject</button>
+      <button class="cookie-action cookie-settings" type="button" data-cookie-settings>Cookie settings</button>
+    </div>
+  </aside>
+  <dialog class="cookie-settings-dialog" id="cookie-settings-dialog" aria-labelledby="cookie-dialog-title">
+    <div class="cookie-dialog-header">
+      <h2 id="cookie-dialog-title" data-cookie-dialog-title>Cookie settings</h2>
+      <button class="cookie-dialog-close" type="button" data-cookie-close aria-label="Close cookie settings">×</button>
+    </div>
+    <p class="cookie-dialog-intro" data-cookie-dialog-description>Choose whether this site may use Google Analytics. You can change this choice at any time using Cookie settings in the footer.</p>
+    <div class="cookie-preference-list">
+      <div class="cookie-preference">
+        <div><strong data-cookie-essential-title>Essential storage</strong><p data-cookie-essential-description>Remembers your language and privacy choice. Always active; it does not enable Analytics.</p></div>
+        <span class="cookie-always-active" data-cookie-always-active>Always active</span>
+      </div>
+      <label class="cookie-preference cookie-analytics-preference">
+        <span><strong data-cookie-analytics-title>Google Analytics</strong><span data-cookie-analytics-description>Loads only after you opt in. You may withdraw consent at any time.</span></span>
+        <input type="checkbox" id="analytics-consent-toggle" aria-label="Google Analytics">
+      </label>
+    </div>
+    <div class="cookie-dialog-actions"><button class="cookie-action cookie-accept" type="button" data-cookie-save>Save choice</button></div>
+  </dialog>
+</body>
+</html>
