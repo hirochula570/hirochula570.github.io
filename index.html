@@ -4,6 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a12">
+  <script>
+    try {
+      const savedAnalyticsChoice = localStorage.getItem("automate-ai-analytics-consent-v1");
+      if (savedAnalyticsChoice === "accepted" || savedAnalyticsChoice === "rejected") {
+        document.documentElement.dataset.analyticsConsent = savedAnalyticsChoice;
+      }
+    } catch (error) {
+      // Keep the consent banner visible when browser storage is unavailable.
+    }
+  </script>
   <title>Automate AI | AI Automation, Chatbots &amp; Web Development</title>
   <meta name="description" content="Automate AI provides AI automation, workflow automation, AI chatbots, and web development for businesses in Morocco and internationally.">
   <link rel="canonical" href="https://yucef.dev/">
@@ -44,6 +54,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="analytics-consent.js" defer></script>
 </head>
 <body>
   <div class="page-glow page-glow-one"></div>
@@ -275,8 +286,38 @@
 
   <footer class="site-footer">
     <div class="container footer-main"><div class="footer-brand"><a href="#top" class="brand"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>automate<span class="brand-ai">.ai</span></span></a><p data-i18n="footerTagline">Intelligent by nature.<br>Human by design.</p><div class="social-links"><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="X social">𝕏</a></div></div><div class="footer-column"><b data-i18n="footerExplore">EXPLORE</b><a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Our work</a><a href="#process" data-i18n="navProcess">How it works</a><a href="#about" data-i18n="navAbout">About us</a></div><div class="footer-column"><b data-i18n="footerServices">WHAT WE DO</b><a href="#services" data-i18n="serviceOneTitle">AI Automation</a><a href="#services" data-i18n="serviceTwoTitle">AI Chatbots</a><a href="#services" data-i18n="serviceThreeTitle">Web Development</a></div><div class="footer-newsletter"><b data-i18n="newsletterTitle">A little more possibility.</b><p data-i18n="newsletterText">Occasional ideas for a smarter way to work. No noise.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email" data-i18n="emailLabel">Email address</label><input id="newsletter-email" type="email" required data-i18n-placeholder="newsletterPlaceholder" placeholder="Your email address"><button aria-label="Subscribe" type="submit">↗</button></form><span class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></span></div></div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI Studio. <span data-i18n="rights">All good things reserved.</span></span><span><a href="#contact" data-i18n="privacyLink">Privacy</a><a href="#contact" data-i18n="termsLink">Terms</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI Studio. <span data-i18n="rights">All good things reserved.</span></span><span><a href="privacy.html" data-i18n="privacyLink">Privacy</a><a href="#contact" data-i18n="termsLink">Terms</a><a href="#cookie-settings" id="cookie-settings-link" data-i18n="cookieSettings">Cookie settings</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
   </footer>
+  <aside class="cookie-banner" id="cookie-consent-banner" role="region" aria-label="Privacy choices">
+    <div class="cookie-banner-copy">
+      <h2 data-cookie-title>Your privacy, your choice</h2>
+      <p data-cookie-description>Allow Google Analytics to collect limited, cookie-based usage information so we can understand how the site is used. Contact form details are never sent to Analytics.</p>
+      <a class="cookie-policy-link" href="privacy.html" data-cookie-policy>Privacy &amp; cookies</a>
+    </div>
+    <div class="cookie-banner-actions">
+      <button class="cookie-action cookie-accept" type="button" data-cookie-accept>Accept</button>
+      <button class="cookie-action cookie-reject" type="button" data-cookie-reject>Reject</button>
+      <button class="cookie-action cookie-settings" type="button" data-cookie-settings>Cookie settings</button>
+    </div>
+  </aside>
+  <dialog class="cookie-settings-dialog" id="cookie-settings-dialog" aria-labelledby="cookie-dialog-title">
+    <div class="cookie-dialog-header">
+      <h2 id="cookie-dialog-title" data-cookie-dialog-title>Cookie settings</h2>
+      <button class="cookie-dialog-close" type="button" data-cookie-close aria-label="Close cookie settings">×</button>
+    </div>
+    <p class="cookie-dialog-intro" data-cookie-dialog-description>Choose whether this site may use Google Analytics. You can change this choice at any time using Cookie settings in the footer.</p>
+    <div class="cookie-preference-list">
+      <div class="cookie-preference">
+        <div><strong data-cookie-essential-title>Essential storage</strong><p data-cookie-essential-description>Remembers your language and privacy choice. Always active; it does not enable Analytics.</p></div>
+        <span class="cookie-always-active" data-cookie-always-active>Always active</span>
+      </div>
+      <label class="cookie-preference cookie-analytics-preference">
+        <span><strong data-cookie-analytics-title>Google Analytics</strong><span data-cookie-analytics-description>Loads only after you opt in. You may withdraw consent at any time.</span></span>
+        <input type="checkbox" id="analytics-consent-toggle" aria-label="Google Analytics">
+      </label>
+    </div>
+    <div class="cookie-dialog-actions"><button class="cookie-action cookie-accept" type="button" data-cookie-save>Save choice</button></div>
+  </dialog>
   <div class="floating-contact" role="group" aria-label="Contact us" data-i18n-aria-label="contactActions">
     <a class="floating-contact-link floating-whatsapp" id="whatsapp-link" href="https://wa.me/212694805732?text=Hello%2C%20I%27m%20interested%20in%20your%20AI%20automation%20services." target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.7 6L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.3 12-11.9 0-3.2-1.3-6.2-3.6-8.5ZM12.1 21.9a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.5 4.6Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.2-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.7 1.2 2.9c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4 0-.1-.2-.2-.5-.4Z"/></svg>

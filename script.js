@@ -4,6 +4,12 @@ const CONTACT_CONFIG = {
   whatsappNumber: "212694805732"
 };
 
+function trackAnalyticsEvent(eventName) {
+  if (typeof window.trackAutomateAiEvent === "function") {
+    window.trackAutomateAiEvent(eventName);
+  }
+}
+
 const whatsappMessages = {
   en: "Hello, I'm interested in your AI automation services.",
   fr: "Bonjour, je suis intéressé par vos services d'automatisation IA.",
@@ -58,7 +64,7 @@ const translations = {
     testimonialEyebrow: "KIND WORDS, REAL IMPACT", testimonialQuote: "“Automate AI didn't just give us a chatbot. They helped us rethink how we show up for our customers—and gave our small team a whole lot of breathing room.”", testimonialRole: "Founder, Morrow & Co.",
     contactEyebrow: "YOUR NEXT CHAPTER STARTS HERE", contactTitle: "Ready to make<br>work <span class=\"gradient-text\">work better?</span>", contactText: "Tell us what's on your mind. No pitch deck required—just a good conversation about what could be.", preferEmail: "Prefer email?", contactNote: "Thoughtful ideas, zero pressure. We usually reply within one business day.", formTitle: "Let's start with hello.", nameLabel: "Your name", namePlaceholder: "How should we call you?", emailLabel: "Email address", emailPlaceholder: "you@company.com", serviceLabel: "What can we help with?", servicePlaceholder: "Choose a service", optionAutomation: "AI automation", optionChatbots: "AI chatbots", optionWeb: "Web development", optionOther: "Something else", messageLabel: "A little about your project", messagePlaceholder: "What's taking up your time, or keeping you curious?", sendMessage: "Send us a message", formPrivacy: "Your details stay between us. Always.", newsletterSuccess: "You're on the list — thanks!", newsletterPlaceholder: "Your email address",
     phoneLabel: "Phone number", phoneHint: "Choose a country and enter your number. Morocco (+212) is selected by default.", phoneInvalid: "Enter a valid phone number for the selected country.", loadingMessage: "Sending your message…", formSuccess: "Thanks! Your message has been sent. We'll be in touch soon.", formError: "We couldn't send your message. Please try again or email us directly.", endpointError: "Form setup is not complete yet. Please contact us by email.", whatsappButton: "WhatsApp us", emailButton: "Email us", contactActions: "Contact us",
-    footerTagline: "Intelligent by nature.<br>Human by design.", footerExplore: "EXPLORE", footerServices: "WHAT WE DO", newsletterTitle: "A little more possibility.", newsletterText: "Occasional ideas for a smarter way to work. No noise.", rights: "All good things reserved.", privacyLink: "Privacy", termsLink: "Terms", backTop: "Back to top"
+    footerTagline: "Intelligent by nature.<br>Human by design.", footerExplore: "EXPLORE", footerServices: "WHAT WE DO", newsletterTitle: "A little more possibility.", newsletterText: "Occasional ideas for a smarter way to work. No noise.", rights: "All good things reserved.", privacyLink: "Privacy", cookieSettings: "Cookie settings", termsLink: "Terms", backTop: "Back to top"
   },
   fr: {
     navServices: "Services", navWork: "Nos projets", navProcess: "Notre méthode", navAbout: "À propos", navCta: "Parlons-en", languageLabel: "Choisir la langue",
@@ -72,7 +78,7 @@ const translations = {
     testimonialEyebrow: "DES MOTS SINCÈRES, UN VRAI IMPACT", testimonialQuote: "« Automate AI ne nous a pas simplement créé un chatbot. L'équipe nous a aidés à repenser notre relation client et a offert un vrai souffle à notre petite équipe. »", testimonialRole: "Fondatrice, Morrow & Co.",
     contactEyebrow: "VOTRE PROCHAINE ÉTAPE COMMENCE ICI", contactTitle: "Prêt à rendre<br>le travail <span class=\"gradient-text\">plus simple ?</span>", contactText: "Parlez-nous de votre projet. Pas besoin de présentation, juste une bonne conversation sur ce qui est possible.", preferEmail: "Vous préférez l'e-mail ?", contactNote: "Des idées réfléchies, sans pression. Nous répondons généralement sous un jour ouvré.", formTitle: "Commençons par bonjour.", nameLabel: "Votre nom", namePlaceholder: "Comment vous appeler ?", emailLabel: "Adresse e-mail", emailPlaceholder: "vous@entreprise.com", serviceLabel: "Comment pouvons-nous vous aider ?", servicePlaceholder: "Choisissez un service", optionAutomation: "Automatisation IA", optionChatbots: "Chatbots IA", optionWeb: "Développement web", optionOther: "Autre demande", messageLabel: "Parlez-nous de votre projet", messagePlaceholder: "Qu'est-ce qui vous prend du temps ou vous inspire ?", sendMessage: "Envoyer un message", formPrivacy: "Vos informations restent confidentielles.", newsletterSuccess: "Inscription confirmée, merci !", newsletterPlaceholder: "Votre adresse e-mail",
     phoneLabel: "Numéro de téléphone", phoneHint: "Choisissez un pays et saisissez votre numéro. Le Maroc (+212) est sélectionné par défaut.", phoneInvalid: "Saisissez un numéro valide pour le pays sélectionné.", loadingMessage: "Envoi de votre message…", formSuccess: "Merci ! Votre message a bien été envoyé. Nous vous répondrons bientôt.", formError: "Votre message n'a pas pu être envoyé. Réessayez ou contactez-nous par e-mail.", endpointError: "Le formulaire n'est pas encore configuré. Contactez-nous par e-mail.", whatsappButton: "Écrivez-nous sur WhatsApp", emailButton: "Écrivez-nous", contactActions: "Nous contacter",
-    footerTagline: "Intelligente par nature.<br>Humaine par conception.", footerExplore: "EXPLORER", footerServices: "NOS SERVICES", newsletterTitle: "Plus de possibilités.", newsletterText: "Des idées ponctuelles pour mieux travailler. Rien de superflu.", rights: "Tous droits réservés aux belles idées.", privacyLink: "Confidentialité", termsLink: "Conditions", backTop: "Retour en haut"
+    footerTagline: "Intelligente par nature.<br>Humaine par conception.", footerExplore: "EXPLORER", footerServices: "NOS SERVICES", newsletterTitle: "Plus de possibilités.", newsletterText: "Des idées ponctuelles pour mieux travailler. Rien de superflu.", rights: "Tous droits réservés aux belles idées.", privacyLink: "Confidentialité", cookieSettings: "Paramètres des cookies", termsLink: "Conditions", backTop: "Retour en haut"
   },
   ar: {
     navServices: "خدماتنا", navWork: "أعمالنا", navProcess: "كيف نعمل", navAbout: "من نحن", navCta: "لنتحدث", languageLabel: "اختر اللغة",
@@ -86,7 +92,7 @@ const translations = {
     testimonialEyebrow: "كلمات طيبة وأثر حقيقي", testimonialQuote: "«لم تكتفِ Automate AI ببناء روبوت محادثة لنا؛ بل ساعدتنا على إعادة التفكير في خدمة عملائنا ومنحت فريقنا الصغير مساحة للتنفس.»", testimonialRole: "المؤسسة، Morrow & Co.",
     contactEyebrow: "خطوتك القادمة تبدأ هنا", contactTitle: "هل أنت مستعد<br>لجعل العمل <span class=\"gradient-text\">أفضل؟</span>", contactText: "أخبرنا بما تفكر فيه. لا حاجة إلى عرض تقديمي، فقط حديث جيد حول ما يمكن تحقيقه.", preferEmail: "تفضل البريد الإلكتروني؟", contactNote: "أفكار مدروسة بلا ضغط. نرد عادة خلال يوم عمل واحد.", formTitle: "لنبدأ بالترحيب.", nameLabel: "اسمك", namePlaceholder: "كيف نناديك؟", emailLabel: "البريد الإلكتروني", emailPlaceholder: "you@company.com", serviceLabel: "كيف يمكننا مساعدتك؟", servicePlaceholder: "اختر خدمة", optionAutomation: "أتمتة الذكاء الاصطناعي", optionChatbots: "روبوتات المحادثة", optionWeb: "تطوير المواقع", optionOther: "شيء آخر", messageLabel: "أخبرنا عن مشروعك", messagePlaceholder: "ما الذي يشغل وقتك أو يثير فضولك؟", sendMessage: "أرسل رسالتك", formPrivacy: "ستبقى بياناتك خاصة بنا دائمًا.", newsletterSuccess: "تم تسجيلك، شكرًا لك!", newsletterPlaceholder: "بريدك الإلكتروني",
     phoneLabel: "رقم الهاتف", phoneHint: "اختر البلد وأدخل رقمك. تم اختيار المغرب (+212) افتراضيًا.", phoneInvalid: "أدخل رقم هاتف صالحًا للبلد المحدد.", loadingMessage: "جارٍ إرسال رسالتك…", formSuccess: "شكرًا لك! تم إرسال رسالتك بنجاح. سنتواصل معك قريبًا.", formError: "تعذر إرسال رسالتك. حاول مجددًا أو راسلنا عبر البريد الإلكتروني.", endpointError: "لم يكتمل إعداد النموذج بعد. يرجى التواصل معنا عبر البريد الإلكتروني.", whatsappButton: "راسلنا عبر واتساب", emailButton: "راسلنا عبر البريد", contactActions: "تواصل معنا",
-    footerTagline: "ذكية بطبيعتها.<br>إنسانية في تصميمها.", footerExplore: "استكشف", footerServices: "خدماتنا", newsletterTitle: "مساحة أوسع للإمكانات.", newsletterText: "أفكار من وقت لآخر لعمل أذكى. بلا ضجيج.", rights: "جميع الحقوق محفوظة.", privacyLink: "الخصوصية", termsLink: "الشروط", backTop: "العودة للأعلى"
+    footerTagline: "ذكية بطبيعتها.<br>إنسانية في تصميمها.", footerExplore: "استكشف", footerServices: "خدماتنا", newsletterTitle: "مساحة أوسع للإمكانات.", newsletterText: "أفكار من وقت لآخر لعمل أذكى. بلا ضجيج.", rights: "جميع الحقوق محفوظة.", privacyLink: "الخصوصية", cookieSettings: "إعدادات ملفات تعريف الارتباط", termsLink: "الشروط", backTop: "العودة للأعلى"
   }
 };
 
@@ -272,6 +278,7 @@ document.querySelectorAll("[data-demo-run]").forEach((button) => {
     button.disabled = true;
     button.setAttribute("aria-busy", "true");
     steps.forEach((step) => step.classList.remove("is-active", "is-complete"));
+    trackAnalyticsEvent("demo_started");
 
     for (let index = 0; index < steps.length; index += 1) {
       const dictionary = showcaseTranslations[languageSelect.value] || showcaseTranslations.en;
@@ -284,6 +291,7 @@ document.querySelectorAll("[data-demo-run]").forEach((button) => {
 
     const dictionary = showcaseTranslations[languageSelect.value] || showcaseTranslations.en;
     status.textContent = dictionary[completionKey];
+    trackAnalyticsEvent("demo_completed");
     button.disabled = false;
     button.removeAttribute("aria-busy");
   });
@@ -371,6 +379,7 @@ contactForm.addEventListener("submit", async (event) => {
     });
     if (!response.ok) throw new Error(`Formspree returned ${response.status}`);
 
+    trackAnalyticsEvent("generate_lead");
     form.reset();
     formFeedback.textContent = (translations[languageSelect.value] || translations.en).formSuccess;
     formFeedback.className = "form-feedback is-success";
