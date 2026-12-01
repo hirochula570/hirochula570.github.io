@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090a12">
+  <meta name="theme-color" content="#070b09">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script>
     try {
       const savedAnalyticsChoice = localStorage.getItem("automate-ai-analytics-consent-v1");
@@ -50,19 +51,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@26.9.2/build/css/intlTelInput.css">
   <link rel="stylesheet" href="styles.css">
   <script src="analytics-consent.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="cursor-spotlight" aria-hidden="true"></div>
   <div class="page-glow page-glow-one"></div>
   <div class="page-glow page-glow-two"></div>
   <header class="site-header" id="top">
     <div class="container nav-wrap">
       <a href="#top" class="brand" aria-label="Automate AI home">
-        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <img class="brand-logo" src="logo.svg" alt="" width="30" height="30">
         <span>automate<span class="brand-ai">.ai</span></span>
       </a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
@@ -71,8 +72,9 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#services" data-i18n="navServices">Services</a>
         <a href="#work" data-i18n="navWork">Our work</a>
-        <a href="#process" data-i18n="navProcess">How it works</a>
-        <a href="#about" data-i18n="navAbout">About us</a>
+        <a href="#process" data-i18n="navProcess">Approach</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
       </nav>
       <div class="nav-actions">
         <label class="language-select">
@@ -83,48 +85,92 @@
             <option value="ar">عربي</option>
           </select>
         </label>
-        <a class="button button-small button-outline nav-cta" href="#contact"><span data-i18n="navCta">Let's talk</span><span class="arrow">↗</span></a>
+        <a class="button button-small button-outline nav-cta" data-magnetic href="#contact"><span data-i18n="navCta">Let's talk</span><span class="arrow">↗</span></a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="hero container">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">YOUR NEXT GROWTH ENGINE</span></div>
-        <h1 data-i18n="heroTitle">Make work flow.<br><span>Make room for</span><br><span class="gradient-text">what's next.</span></h1>
-        <p class="hero-intro" data-i18n="heroText">We build intelligent automations, AI chatbots, and digital experiences that give ambitious teams their time back.</p>
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="hero-copy" data-parallax-speed="-0.035">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">INTELLIGENCE, PUT TO WORK</span></div>
+        <h1 id="hero-heading" data-i18n="heroTitle">Less work.<br><span class="gradient-text">More possibilities.</span></h1>
+        <p class="hero-intro" data-i18n="heroText">Thoughtful automation, useful AI, and digital experiences—built around the way your business works.</p>
         <div class="hero-buttons">
-          <a class="button button-primary" href="#contact"><span data-i18n="heroCta">Build your advantage</span><span class="arrow">↗</span></a>
-          <a class="text-link" href="#work"><span class="play-icon">▶</span><span data-i18n="heroSecondary">See what we do</span></a>
+          <a class="button button-primary" data-magnetic href="#contact"><span data-i18n="heroCta">Start a conversation</span><span class="arrow">↗</span></a>
+          <a class="text-link" href="#workflow"><span class="play-icon">↓</span><span data-i18n="heroSecondary">Explore the system</span></a>
         </div>
-        <div class="hero-proof">
-          <div class="avatar-stack" aria-hidden="true"><span>J</span><span>M</span><span>A</span><span>+</span></div>
-          <div><div class="rating-stars">★★★★★</div><p data-i18n="heroProof"><strong>50+ teams</strong> work smarter with us</p></div>
-        </div>
+        <div class="hero-note"><span class="hero-note-line"></span><span data-i18n="heroNote">MADE FOR THE WORK THAT MATTERS</span></div>
       </div>
 
-      <div class="hero-visual" aria-label="Illustration of connected AI workflows">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="orbit-dot orbit-dot-a"></div><div class="orbit-dot orbit-dot-b"></div>
-        <div class="visual-card workflow-card glass-card">
-          <div class="workflow-head"><span class="mini-icon purple-icon">✦</span><div><strong data-i18n="workflowTitle">Smart workflow</strong><small data-i18n="workflowStatus">Running smoothly</small></div><span class="live-pill"><i></i> LIVE</span></div>
-          <div class="workflow-line"><div class="flow-node"><span class="node-icon">✉</span><span><b data-i18n="workflowTrigger">New lead</b><small data-i18n="workflowTriggerSub">Website form</small></span><span class="node-check">✓</span></div></div>
-          <div class="flow-connector"><span></span></div>
-          <div class="workflow-line"><div class="flow-node"><span class="node-icon blue-icon">✧</span><span><b data-i18n="workflowAi">AI qualification</b><small data-i18n="workflowAiSub">Personalized scoring</small></span><span class="node-check">✓</span></div></div>
-          <div class="flow-connector"><span></span></div>
-          <div class="workflow-line"><div class="flow-node"><span class="node-icon green-icon">↗</span><span><b data-i18n="workflowAction">CRM updated</b><small data-i18n="workflowActionSub">Sales team notified</small></span><span class="node-check">✓</span></div></div>
-          <div class="workflow-foot"><span data-i18n="workflowFoot">3 steps automated</span><span>2.4s <span class="lightning">⚡</span></span></div>
+      <div class="hero-visual" aria-label="Interactive AI visualization" data-i18n-aria-label="sphereLabel">
+        <canvas class="particle-canvas" id="particle-network" aria-hidden="true"></canvas>
+        <div class="sphere-scene" data-parallax-speed="0.025">
+          <div class="sphere-orbit sphere-orbit-one"></div>
+          <div class="sphere-orbit sphere-orbit-two"></div>
+          <div class="sphere-orbit sphere-orbit-three"></div>
+          <div class="ai-sphere" role="img" data-i18n-aria-label="sphereLabel">
+            <canvas class="neural-sphere-canvas" id="neural-sphere" aria-hidden="true"></canvas>
+            <span class="sphere-highlight"></span>
+            <span class="sphere-contour sphere-contour-one"></span>
+            <span class="sphere-contour sphere-contour-two"></span>
+            <span class="sphere-core"></span>
+          </div>
+          <span class="sphere-coordinate coordinate-one" aria-hidden="true" data-i18n="coordinateInput">01 / INPUT</span>
+          <span class="sphere-coordinate coordinate-two" aria-hidden="true" data-i18n="coordinateIntelligence">02 / INTELLIGENCE</span>
+          <span class="sphere-coordinate coordinate-three" aria-hidden="true" data-i18n="coordinateAction">03 / ACTION</span>
         </div>
-        <div class="float-card float-card-top glass-card"><span class="float-icon">✧</span><span><b>+38%</b><small data-i18n="floatLeads">more qualified leads</small></span><span class="float-spark">⌁</span></div>
-        <div class="float-card float-card-bottom glass-card"><span class="pulse-icon"><i></i></span><span><b data-i18n="floatAlways">Always on</b><small data-i18n="floatSupport">AI customer support</small></span></div>
-        <div class="visual-caption"><span class="caption-line"></span><span data-i18n="visualCaption">LESS BUSYWORK. MORE MOMENTUM.</span></div>
+        <div class="hero-visual-label"><span class="visual-label-dot"></span><span data-i18n="sphereCaption">A MORE HUMAN KIND OF INTELLIGENCE</span></div>
       </div>
-      <div class="hero-scroll"><span></span><span data-i18n="scrollLabel">SCROLL TO EXPLORE</span></div>
     </section>
 
-    <section class="trust-strip">
-      <div class="container trust-inner"><p data-i18n="trustLabel">THE SMARTER WAY TO WORK, FOR TEAMS LIKE</p><div class="trust-logos"><span class="trust-logo logo-north">northstar<span>®</span></span><span class="trust-logo logo-vertex">◈ VERTEX</span><span class="trust-logo logo-kinetic">kinetic<span class="logo-dot">.</span></span><span class="trust-logo logo-morrow">MORROW</span><span class="trust-logo logo-summit">▲ SUMMIT</span></div></div>
+    <section class="workflow-section" id="workflow" aria-labelledby="workflow-section-title">
+      <div class="container">
+        <div class="workflow-section-heading">
+          <div>
+            <div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="workflowEyebrow">A SYSTEM, IN MOTION</span></div>
+            <h2 id="workflow-section-title" data-i18n="workflowSectionTitle">From signal <span class="muted-heading">to momentum.</span></h2>
+          </div>
+          <p data-i18n="workflowSectionText">A clear view of how thoughtful automation connects people, decisions, and the tools you already use.</p>
+        </div>
+        <div class="workflow-canvas" id="workflow-canvas">
+          <div class="workflow-canvas-top"><span data-i18n="workflowTitle">Customer request → business result</span><span class="workflow-canvas-mode" data-i18n="workflowDemoTag">INTERACTIVE DEMO · SIMULATED</span><span class="workflow-canvas-index">FLOW / 001</span></div>
+          <div class="workflow-sequence" aria-label="Automation workflow" data-i18n-aria-label="workflowAria">
+            <article class="workflow-module">
+              <span class="workflow-module-icon" aria-hidden="true">↗</span>
+              <span class="workflow-module-index">01</span>
+              <h3 data-i18n="workflowRequest">Customer request</h3>
+              <p data-i18n="workflowRequestSub">A question or task</p>
+            </article>
+            <span class="workflow-connection" aria-hidden="true"><i></i></span>
+            <article class="workflow-module workflow-module-ai">
+              <span class="workflow-module-icon" aria-hidden="true">✳</span>
+              <span class="workflow-module-index">02</span>
+              <h3 data-i18n="workflowAiProcessing">AI processing</h3>
+              <p data-i18n="workflowAiProcessingSub">Context and intent</p>
+            </article>
+            <span class="workflow-connection" aria-hidden="true"><i></i></span>
+            <article class="workflow-module">
+              <span class="workflow-module-icon" aria-hidden="true">⌘</span>
+              <span class="workflow-module-index">03</span>
+              <h3 data-i18n="workflowAutomation">Automated workflow</h3>
+              <p data-i18n="workflowAutomationSub">The right steps, connected</p>
+            </article>
+            <span class="workflow-connection" aria-hidden="true"><i></i></span>
+            <article class="workflow-module workflow-module-result">
+              <span class="workflow-module-icon" aria-hidden="true">◇</span>
+              <span class="workflow-module-index">04</span>
+              <h3 data-i18n="workflowBusinessResult">Business result</h3>
+              <p data-i18n="workflowBusinessResultSub">A clear next action</p>
+            </article>
+          </div>
+          <div class="workflow-canvas-bottom">
+            <span data-i18n="workflowFoot">A connected path, designed around your tools</span>
+            <button type="button" class="workflow-play" data-run-workflow><span data-i18n="workflowRun">Run the flow</span><span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="workflow-status sr-only" id="workflow-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
     </section>
 
     <section class="section container" id="services">
@@ -133,7 +179,7 @@
         <p data-i18n="servicesIntro">The right technology should feel like an extra teammate—not another thing to manage.</p>
       </div>
       <div class="service-grid">
-        <article class="service-card service-featured">
+        <article class="service-card service-featured" data-tilt>
           <div class="service-top"><span class="service-number">01 / AUTOMATION</span><span class="service-icon automation-icon">⟳</span></div>
           <h3 data-i18n="serviceOneTitle">AI Automation</h3>
           <p data-i18n="serviceOneText">Connect your tools and make repetitive work disappear. We design custom workflows that keep your business moving—even while you sleep.</p>
@@ -141,7 +187,7 @@
           <a class="service-link" href="#contact"><span data-i18n="exploreService">Explore service</span><span>↗</span></a>
           <div class="service-art automation-art"><span>✦</span><i></i><b></b><em></em></div>
         </article>
-        <article class="service-card">
+        <article class="service-card" data-tilt>
           <div class="service-top"><span class="service-number">02 / CONVERSATION</span><span class="service-icon chatbot-icon">✳</span></div>
           <h3 data-i18n="serviceTwoTitle">AI Chatbots</h3>
           <p data-i18n="serviceTwoText">Give every customer a thoughtful answer, instantly. Helpful AI assistants that understand your business and sound like your brand.</p>
@@ -149,7 +195,7 @@
           <a class="service-link" href="#contact"><span data-i18n="exploreService">Explore service</span><span>↗</span></a>
           <div class="chat-art"><span class="chat-bubble bubble-one">Hey there! <i>✦</i></span><span class="chat-bubble bubble-two">How can I help?</span><span class="chat-orb">✧</span></div>
         </article>
-        <article class="service-card">
+        <article class="service-card" data-tilt>
           <div class="service-top"><span class="service-number">03 / DIGITAL EXPERIENCE</span><span class="service-icon web-icon">◩</span></div>
           <h3 data-i18n="serviceThreeTitle">Web Development</h3>
           <p data-i18n="serviceThreeText">Fast, beautiful websites built to turn visitors into customers. Thoughtful design, modern technology, and no compromises.</p>
@@ -164,7 +210,7 @@
       <div class="container">
         <div class="section-heading work-heading">
           <div><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="showcaseEyebrow">SOLUTION CONCEPTS</span></div><h2 data-i18n="showcaseTitle">Ideas made <span class="muted-heading">interactive.</span></h2><p class="showcase-note" data-i18n="showcaseNote">Interactive concept demos with fictional sample data. These are not completed client projects.</p></div>
-          <a class="button button-outline" href="#contact"><span data-i18n="showcaseCta">Discuss a solution</span><span class="arrow">↗</span></a>
+          <a class="button button-outline" data-magnetic href="#contact"><span data-i18n="showcaseCta">Discuss a solution</span><span class="arrow">↗</span></a>
         </div>
         <div class="project-grid project-showcase-grid">
           <article class="project-card project-showcase-card" data-demo-card="order">
@@ -188,7 +234,7 @@
               <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="orderSolution">Capture a new order, add it to a sheet, notify the team, then confirm it to the customer.</p></div>
               <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>HTML form</span><span>Google Sheets</span><span>Email</span><span>Webhooks</span></div></div>
               <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="orderBenefit">Less manual copying, quicker team visibility, and consistent order confirmations.</p></div>
-              <a class="button button-primary showcase-request" href="#contact" data-request-service="automation" data-request-message="orderRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+              <a class="button button-primary showcase-request" data-magnetic href="#contact" data-request-service="automation" data-request-message="orderRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
             </div>
           </article>
           <article class="project-card project-showcase-card" data-demo-card="support">
@@ -212,7 +258,7 @@
               <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="supportSolution">Answer routine questions in the customer's language and route uncertain or sensitive cases to a human.</p></div>
               <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>LLM integration</span><span>Knowledge base</span><span>Web widget</span><span>Human handoff</span></div></div>
               <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="supportBenefit">More consistent first responses, multilingual access, and a smoother human handoff.</p></div>
-              <a class="button button-primary showcase-request" href="#contact" data-request-service="chatbots" data-request-message="supportRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+              <a class="button button-primary showcase-request" data-magnetic href="#contact" data-request-service="chatbots" data-request-message="supportRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
             </div>
           </article>
           <article class="project-card project-showcase-card" data-demo-card="lead">
@@ -236,7 +282,7 @@
               <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="leadSolution">Collect each inquiry, organize its details, notify the right person, and prompt a next step.</p></div>
               <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>Web form</span><span>CRM</span><span>Email/Slack</span><span>Webhooks</span></div></div>
               <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="leadBenefit">Clearer lead ownership, less manual sorting, and more dependable follow-up.</p></div>
-              <a class="button button-primary showcase-request" href="#contact" data-request-service="automation" data-request-message="leadRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+              <a class="button button-primary showcase-request" data-magnetic href="#contact" data-request-service="automation" data-request-message="leadRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
             </div>
           </article>
         </div>
@@ -249,27 +295,39 @@
         <p data-i18n="processIntro">A clear, collaborative process that gets you from idea to impact—without the mystery.</p>
       </div>
       <div class="process-grid">
-        <article class="process-step"><span class="step-number">01</span><div class="step-symbol">⌕</div><h3 data-i18n="stepOneTitle">Discover</h3><p data-i18n="stepOneText">We learn how your business works, where the friction is, and what better could look like.</p><span class="step-line"></span></article>
-        <article class="process-step"><span class="step-number">02</span><div class="step-symbol">⌘</div><h3 data-i18n="stepTwoTitle">Design</h3><p data-i18n="stepTwoText">Together, we shape the right solution around your team, your tools, and your goals.</p><span class="step-line"></span></article>
-        <article class="process-step"><span class="step-number">03</span><div class="step-symbol">✳</div><h3 data-i18n="stepThreeTitle">Build</h3><p data-i18n="stepThreeText">We bring it to life, keep you in the loop, and make sure everything works in the real world.</p><span class="step-line"></span></article>
-        <article class="process-step"><span class="step-number">04</span><div class="step-symbol">↗</div><h3 data-i18n="stepFourTitle">Grow</h3><p data-i18n="stepFourText">We fine-tune, measure what matters, and keep finding new ways to move you forward.</p></article>
+        <article class="process-step"><span class="step-number">01</span><div class="step-symbol">⌕</div><h3 data-i18n="stepOneTitle">Listen</h3><p data-i18n="stepOneText">We start with the people, processes, and small frictions behind the brief.</p><span class="step-line"></span></article>
+        <article class="process-step"><span class="step-number">02</span><div class="step-symbol">⌘</div><h3 data-i18n="stepTwoTitle">Shape</h3><p data-i18n="stepTwoText">We map a practical solution around your goals, tools, and real constraints.</p><span class="step-line"></span></article>
+        <article class="process-step"><span class="step-number">03</span><div class="step-symbol">✳</div><h3 data-i18n="stepThreeTitle">Make</h3><p data-i18n="stepThreeText">We build, test, and refine the experience together—one useful step at a time.</p></article>
       </div>
     </section>
 
     <section class="section about-section" id="about">
       <div class="container about-inner">
-        <div class="about-visual"><div class="about-orbit"></div><div class="about-core"><span class="brand-mark large-mark"><span></span><span></span><span></span><span></span></span><b>HUMAN<br>BY DESIGN</b></div><span class="about-label about-label-one">✦&nbsp; LESS REPETITION</span><span class="about-label about-label-two">✧&nbsp; MORE POSSIBILITY</span><span class="about-label about-label-three">↗&nbsp; BUILT TO GROW</span></div>
-        <div class="about-copy"><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="aboutEyebrow">TECH SHOULD GIVE YOU MORE</span></div><h2 data-i18n="aboutTitle">More time for<br><span class="gradient-text">the human stuff.</span></h2><p data-i18n="aboutText">We're a small, curious team helping good businesses make technology work for people. No jargon for jargon's sake. No one-size-fits-all playbooks. Just thoughtful solutions, built around you.</p><div class="about-stats"><div><b>50<span>+</span></b><small data-i18n="statPartners">teams empowered</small></div><div><b>12k<span>+</span></b><small data-i18n="statHours">hours given back</small></div><div><b>4.9<span>/5</span></b><small data-i18n="statRating">partner happiness</small></div></div><a class="text-link about-link" href="#contact"><span data-i18n="aboutCta">Get to know us</span><span class="arrow">↗</span></a></div>
+        <div class="about-visual"><div class="about-orbit"></div><div class="about-core"><img class="brand-logo large-mark" src="logo.svg" alt=""><b data-i18n="aboutCore">HUMAN<br>BY DESIGN</b></div><span class="about-label about-label-one" data-i18n="aboutLabelOne">✦&nbsp; LESS REPETITION</span><span class="about-label about-label-two" data-i18n="aboutLabelTwo">✧&nbsp; MORE POSSIBILITY</span><span class="about-label about-label-three" data-i18n="aboutLabelThree">↗&nbsp; BUILT TO GROW</span></div>
+        <div class="about-copy"><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="aboutEyebrow">TECH SHOULD FEEL HUMAN</span></div><h2 data-i18n="aboutTitle">Make room for<br><span class="gradient-text">what matters.</span></h2><p data-i18n="aboutText">The best technology does its work quietly. We bring automation, AI, and design together to make everyday work feel clearer and more considered.</p><div class="about-principles"><span data-i18n="principleOne">Useful by design</span><span data-i18n="principleTwo">Clear by default</span><span data-i18n="principleThree">Human, always</span></div><a class="text-link about-link" href="#contact"><span data-i18n="aboutCta">Tell us what you imagine</span><span class="arrow">↗</span></a></div>
       </div>
     </section>
 
-    <section class="testimonial-section container">
-      <div class="testimonial-card"><span class="quote-mark">“</span><div class="testimonial-content"><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="testimonialEyebrow">KIND WORDS, REAL IMPACT</span></div><blockquote data-i18n="testimonialQuote">“Automate AI didn't just give us a chatbot. They helped us rethink how we show up for our customers—and gave our small team a whole lot of breathing room.”</blockquote><div class="testimonial-person"><span class="person-avatar">SL</span><span><b>Sarah Lin</b><small data-i18n="testimonialRole">Founder, Morrow & Co.</small></span><span class="testimonial-stars">★★★★★</span></div></div><div class="testimonial-decoration"><span>✦</span><i></i><b></b></div></div>
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-heading">
+          <div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="faqEyebrow">GOOD QUESTIONS, CLEAR ANSWERS</span></div>
+          <h2 data-i18n="faqTitle">Before we<br><span class="muted-heading">begin.</span></h2>
+          <p data-i18n="faqIntro">A few useful details about what working together can look like.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary data-i18n="faqQuestionOne">What can you automate?</summary><p data-i18n="faqAnswerOne">We can explore repetitive, rule-based work across forms, spreadsheets, CRMs, notifications, and connected business tools. The right scope depends on your process.</p></details>
+          <details class="faq-item"><summary data-i18n="faqQuestionTwo">Do I need to change the tools I already use?</summary><p data-i18n="faqAnswerTwo">Not necessarily. We start by understanding your current setup and look for a sensible way to connect or improve it before suggesting replacements.</p></details>
+          <details class="faq-item"><summary data-i18n="faqQuestionThree">Can an AI chatbot hand a conversation to a person?</summary><p data-i18n="faqAnswerThree">Yes. A well-scoped assistant can answer routine questions and make a clear handoff when a request needs human attention.</p></details>
+          <details class="faq-item"><summary data-i18n="faqQuestionFour">Do you work with businesses outside Morocco?</summary><p data-i18n="faqAnswerFour">Yes. We can discuss projects in Morocco and internationally, with communication and delivery planned around the project.</p></details>
+          <details class="faq-item"><summary data-i18n="faqQuestionFive">How do we get started?</summary><p data-i18n="faqAnswerFive">Send a short note through the contact form. We can use that first conversation to understand the challenge and decide whether there is a good next step.</p></details>
+        </div>
+      </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="container contact-inner">
-        <div class="contact-copy"><div class="eyebrow"><span class="status-dot"></span><span data-i18n="contactEyebrow">YOUR NEXT CHAPTER STARTS HERE</span></div><h2 data-i18n="contactTitle">Ready to make<br>work <span class="gradient-text">work better?</span></h2><p data-i18n="contactText">Tell us what's on your mind. No pitch deck required—just a good conversation about what could be.</p><div class="contact-direct"><span class="mail-icon">✉</span><span><small data-i18n="preferEmail">Prefer email?</small><a id="contact-email-link" href="mailto:hello@example.com">hello@example.com ↗</a></span></div><div class="contact-note"><span>✦</span><span data-i18n="contactNote">Thoughtful ideas, zero pressure. We usually reply within one business day.</span></div></div>
+        <div class="contact-copy"><div class="eyebrow"><span class="status-dot"></span><span data-i18n="contactEyebrow">A GOOD PLACE TO BEGIN</span></div><h2 data-i18n="contactTitle">Let’s make<br><span class="gradient-text">something useful.</span></h2><p data-i18n="contactText">Tell us what feels harder than it should. We’ll explore a thoughtful next step together.</p><div class="contact-direct"><span class="mail-icon">✉</span><span><small data-i18n="preferEmail">Prefer email?</small><a id="contact-email-link" href="mailto:hello@example.com">hello@example.com ↗</a></span></div><div class="contact-note"><span>✦</span><span data-i18n="contactNote">No pressure. Just a clear conversation about what might help.</span></div></div>
         <form class="contact-form" id="contact-form" action="https://formspree.io/f/xnpdklbw" method="post">
           <div class="form-heading"><span data-i18n="formTitle">Let's start with hello.</span><span class="form-sparkle">✧</span></div>
           <div class="form-row"><label><span data-i18n="nameLabel">Your name</span><input type="text" name="name" autocomplete="name" required data-i18n-placeholder="namePlaceholder" placeholder="How should we call you?"></label><label><span data-i18n="emailLabel">Email address</span><input type="email" name="email" autocomplete="email" required data-i18n-placeholder="emailPlaceholder" placeholder="you@company.com"></label></div>
@@ -285,8 +343,22 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-main"><div class="footer-brand"><a href="#top" class="brand"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>automate<span class="brand-ai">.ai</span></span></a><p data-i18n="footerTagline">Intelligent by nature.<br>Human by design.</p><div class="social-links"><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="X social">𝕏</a></div></div><div class="footer-column"><b data-i18n="footerExplore">EXPLORE</b><a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Our work</a><a href="#process" data-i18n="navProcess">How it works</a><a href="#about" data-i18n="navAbout">About us</a></div><div class="footer-column"><b data-i18n="footerServices">WHAT WE DO</b><a href="#services" data-i18n="serviceOneTitle">AI Automation</a><a href="#services" data-i18n="serviceTwoTitle">AI Chatbots</a><a href="#services" data-i18n="serviceThreeTitle">Web Development</a></div><div class="footer-newsletter"><b data-i18n="newsletterTitle">A little more possibility.</b><p data-i18n="newsletterText">Occasional ideas for a smarter way to work. No noise.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email" data-i18n="emailLabel">Email address</label><input id="newsletter-email" type="email" required data-i18n-placeholder="newsletterPlaceholder" placeholder="Your email address"><button aria-label="Subscribe" type="submit">↗</button></form><span class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></span></div></div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI Studio. <span data-i18n="rights">All good things reserved.</span></span><span><a href="privacy.html" data-i18n="privacyLink">Privacy</a><a href="#contact" data-i18n="termsLink">Terms</a><a href="#cookie-settings" id="cookie-settings-link" data-i18n="cookieSettings">Cookie settings</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Automate AI home"><img class="brand-logo" src="logo.svg" alt="" width="30" height="30"><span>automate<span class="brand-ai">.ai</span></span></a>
+        <p data-i18n="footerTagline">Less busywork.<br>More human work.</p>
+      </div>
+      <nav class="footer-column" aria-label="Footer navigation">
+        <b data-i18n="footerExplore">EXPLORE</b>
+        <a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Work</a><a href="#process" data-i18n="navProcess">Approach</a><a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+      <div class="footer-column">
+        <b data-i18n="footerServices">CAPABILITIES</b>
+        <a href="#services" data-i18n="serviceOneTitle">AI Automation</a><a href="#services" data-i18n="serviceTwoTitle">AI Chatbots</a><a href="#services" data-i18n="serviceThreeTitle">Web Development</a>
+      </div>
+      <a class="footer-contact-link" href="#contact"><span data-i18n="footerContact">Have a good question?</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI. <span data-i18n="rights">Built with intention.</span></span><span><a href="privacy.html" data-i18n="privacyLink">Privacy</a><a href="#cookie-settings" id="cookie-settings-link" data-i18n="cookieSettings">Cookie settings</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
   </footer>
   <aside class="cookie-banner" id="cookie-consent-banner" role="region" aria-label="Privacy choices">
     <div class="cookie-banner-copy">

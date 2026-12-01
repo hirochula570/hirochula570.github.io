@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="emerald" x1="9" y1="8" x2="55" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#effff4"/>
+      <stop offset=".48" stop-color="#39e58b"/>
+      <stop offset="1" stop-color="#0e9f65"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 5.5 55 18.75v26.5L32 58.5 9 45.25v-26.5L32 5.5Z" stroke="url(#emerald)" stroke-width="2.2"/>
+  <path d="M32 18.5 43.5 25v14L32 45.5 20.5 39V25L32 18.5Z" stroke="url(#emerald)" stroke-width="1.9"/>
+  <path d="M32 18.5v-6M43.5 25l5.2-3M43.5 39l5.2 3M32 45.5v6M20.5 39l-5.2 3M20.5 25l-5.2-3" stroke="url(#emerald)" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="32" cy="12" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <circle cx="50.7" cy="21" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <circle cx="50.7" cy="43" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <circle cx="32" cy="52" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <circle cx="13.3" cy="43" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <circle cx="13.3" cy="21" r="3.2" fill="#07110c" stroke="url(#emerald)" stroke-width="1.9"/>
+  <path d="m32 27.1 4.9 4.9-4.9 4.9-4.9-4.9 4.9-4.9Z" fill="url(#emerald)"/>
+  <circle cx="32" cy="32" r="1.35" fill="#f5fff8"/>
+</svg>
