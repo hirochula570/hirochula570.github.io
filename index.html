@@ -152,21 +152,81 @@
     <section class="section work-section" id="work">
       <div class="container">
         <div class="section-heading work-heading">
-          <div><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="workEyebrow">A FEW GOOD TRANSFORMATIONS</span></div><h2 data-i18n="workTitle">Proof is in <span class="muted-heading">the progress.</span></h2></div>
-          <a class="button button-outline" href="#contact"><span data-i18n="workCta">Have a project in mind?</span><span class="arrow">↗</span></a>
+          <div><div class="eyebrow section-eyebrow"><span class="eyebrow-dash"></span><span data-i18n="showcaseEyebrow">SOLUTION CONCEPTS</span></div><h2 data-i18n="showcaseTitle">Ideas made <span class="muted-heading">interactive.</span></h2><p class="showcase-note" data-i18n="showcaseNote">Interactive concept demos with fictional sample data. These are not completed client projects.</p></div>
+          <a class="button button-outline" href="#contact"><span data-i18n="showcaseCta">Discuss a solution</span><span class="arrow">↗</span></a>
         </div>
-        <div class="project-grid">
-          <article class="project-card project-large">
-            <div class="project-visual project-visual-one"><div class="dashboard-window"><div class="dash-top"><span>Pulse<span class="dash-dot">.</span></span><span>Overview&nbsp; ▾</span></div><div class="dash-total"><small>Monthly revenue</small><strong>$84,290 <em>↗ 24.8%</em></strong></div><div class="chart-labels"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-            <div class="project-meta"><div><span class="project-type" data-i18n="projectOneType">AUTOMATION · E-COMMERCE</span><h3 data-i18n="projectOneTitle">A smoother path to scale</h3><p data-i18n="projectOneText">Automated order and customer care workflows for a growing retail brand.</p></div><span class="project-result"><b>18 hrs</b><small data-i18n="savedWeekly">saved every week</small></span></div>
+        <div class="project-grid project-showcase-grid">
+          <article class="project-card project-showcase-card" data-demo-card="order">
+            <div class="showcase-card-heading"><span class="project-demo-badge" data-i18n="demoBadge">DEMO · FICTIONAL DATA</span><span class="showcase-number">01</span></div>
+            <div class="workflow-preview">
+              <div class="workflow-preview-heading"><span data-i18n="orderWorkflowLabel">Order workflow</span><span class="workflow-live-dot" aria-hidden="true"></span></div>
+              <div class="workflow-track" role="list" data-i18n-aria-label="orderWorkflowLabel">
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">01</span><span data-i18n="orderStepOne">Order form</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">02</span><span data-i18n="orderStepTwo">Google Sheets</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">03</span><span data-i18n="orderStepThree">Email alert</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">04</span><span data-i18n="orderStepFour">Customer confirmation</span></div>
+              </div>
+              <div class="workflow-sample"><span data-i18n="sampleDataLabel">Fictional sample</span><p data-i18n="orderSample">Order DEMO-1042 · Amina Example · 890 MAD</p></div>
+              <div class="workflow-demo-controls"><button class="demo-run-button" type="button" data-demo-run="order"><span data-i18n="runDemo">Run demo</span><span aria-hidden="true">↗</span></button><p class="workflow-demo-status" data-demo-status="order" role="status" aria-live="polite" data-i18n="demoReady">Ready. Simulation only; no external services are contacted.</p></div>
+            </div>
+            <div class="showcase-card-content">
+              <span class="project-type" data-i18n="orderType">E-COMMERCE · DEMONSTRATION</span>
+              <h3 data-i18n="orderTitle">E-commerce Order Automation</h3>
+              <p class="showcase-summary" data-i18n="orderSummary">An illustrative path from checkout to customer confirmation.</p>
+              <div class="showcase-detail"><h4 data-i18n="problemLabel">Business problem</h4><p data-i18n="orderProblem">Manual order entry can lead to slow updates and missed confirmations.</p></div>
+              <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="orderSolution">Capture a new order, add it to a sheet, notify the team, then confirm it to the customer.</p></div>
+              <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>HTML form</span><span>Google Sheets</span><span>Email</span><span>Webhooks</span></div></div>
+              <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="orderBenefit">Less manual copying, quicker team visibility, and consistent order confirmations.</p></div>
+              <a class="button button-primary showcase-request" href="#contact" data-request-service="automation" data-request-message="orderRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+            </div>
           </article>
-          <article class="project-card">
-            <div class="project-visual project-visual-two"><div class="phone-mock"><div class="phone-notch"></div><div class="bot-header"><span class="bot-avatar">✧</span><span><b>AVA</b><small>Always here to help</small></span><i></i></div><div class="chat-date">TODAY, 10:42 AM</div><div class="chat-message">Hi! Looking for a little inspiration?</div><div class="chat-reply">I'd love some recommendations ✨</div><div class="chat-message">Absolutely! What kind of trip are you dreaming of?</div><div class="chat-input">Write a message... <span>↑</span></div></div><div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div></div>
-            <div class="project-meta"><div><span class="project-type" data-i18n="projectTwoType">AI CHATBOT · TRAVEL</span><h3 data-i18n="projectTwoTitle">Support that feels human</h3><p data-i18n="projectTwoText">A brand-trained travel assistant, ready for every conversation.</p></div><span class="project-result"><b>4.9/5</b><small data-i18n="customerRating">customer rating</small></span></div>
+          <article class="project-card project-showcase-card" data-demo-card="support">
+            <div class="showcase-card-heading"><span class="project-demo-badge" data-i18n="demoBadge">DEMO · FICTIONAL DATA</span><span class="showcase-number">02</span></div>
+            <div class="workflow-preview">
+              <div class="workflow-preview-heading"><span data-i18n="supportWorkflowLabel">Customer support flow</span><span class="workflow-live-dot" aria-hidden="true"></span></div>
+              <div class="workflow-track" role="list" data-i18n-aria-label="supportWorkflowLabel">
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">01</span><span data-i18n="supportStepOne">Customer question</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">02</span><span data-i18n="supportStepTwo">AI response</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">03</span><span data-i18n="supportStepThree">Language match</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">04</span><span data-i18n="supportStepFour">Human handoff</span></div>
+              </div>
+              <div class="workflow-sample"><span data-i18n="sampleDataLabel">Fictional sample</span><p data-i18n="supportSample">Demo visitor: “Where is my delivery?” · Example order only</p></div>
+              <div class="workflow-demo-controls"><button class="demo-run-button" type="button" data-demo-run="support"><span data-i18n="runDemo">Run demo</span><span aria-hidden="true">↗</span></button><p class="workflow-demo-status" data-demo-status="support" role="status" aria-live="polite" data-i18n="demoReady">Ready. Simulation only; no external services are contacted.</p></div>
+            </div>
+            <div class="showcase-card-content">
+              <span class="project-type" data-i18n="supportType">AI CUSTOMER SUPPORT · DEMONSTRATION</span>
+              <h3 data-i18n="supportTitle">AI Customer Support Chatbot</h3>
+              <p class="showcase-summary" data-i18n="supportSummary">A multilingual support concept with a clear path to a person.</p>
+              <div class="showcase-detail"><h4 data-i18n="problemLabel">Business problem</h4><p data-i18n="supportProblem">Repeated questions take time, while language gaps or complex requests need careful handling.</p></div>
+              <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="supportSolution">Answer routine questions in the customer's language and route uncertain or sensitive cases to a human.</p></div>
+              <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>LLM integration</span><span>Knowledge base</span><span>Web widget</span><span>Human handoff</span></div></div>
+              <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="supportBenefit">More consistent first responses, multilingual access, and a smoother human handoff.</p></div>
+              <a class="button button-primary showcase-request" href="#contact" data-request-service="chatbots" data-request-message="supportRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+            </div>
           </article>
-          <article class="project-card">
-            <div class="project-visual project-visual-three"><div class="site-mock"><div class="site-nav"><span>FORME<span>.</span></span><small>STUDIO&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</small></div><div class="site-main"><small>MOVE WITH INTENTION</small><b>Find your<br><i>form.</i></b><span>Thoughtful movement, for every body.</span><button>EXPLORE CLASSES&nbsp; ↗</button></div><div class="site-side-text">EST. 2024&nbsp; —&nbsp; NYC</div></div><div class="design-orb"></div></div>
-            <div class="project-meta"><div><span class="project-type" data-i18n="projectThreeType">WEB DEVELOPMENT · WELLNESS</span><h3 data-i18n="projectThreeTitle">A digital home to grow into</h3><p data-i18n="projectThreeText">A warm, conversion-focused experience for an independent studio.</p></div><span class="project-result"><b>+62%</b><small data-i18n="moreBookings">more bookings</small></span></div>
+          <article class="project-card project-showcase-card" data-demo-card="lead">
+            <div class="showcase-card-heading"><span class="project-demo-badge" data-i18n="demoBadge">DEMO · FICTIONAL DATA</span><span class="showcase-number">03</span></div>
+            <div class="workflow-preview">
+              <div class="workflow-preview-heading"><span data-i18n="leadWorkflowLabel">Lead management flow</span><span class="workflow-live-dot" aria-hidden="true"></span></div>
+              <div class="workflow-track" role="list" data-i18n-aria-label="leadWorkflowLabel">
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">01</span><span data-i18n="leadStepOne">Lead capture</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">02</span><span data-i18n="leadStepTwo">Data organized</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">03</span><span data-i18n="leadStepThree">Team notified</span></div>
+                <div class="workflow-step" role="listitem"><span class="workflow-step-icon">04</span><span data-i18n="leadStepFour">Follow-up</span></div>
+              </div>
+              <div class="workflow-sample"><span data-i18n="sampleDataLabel">Fictional sample</span><p data-i18n="leadSample">Sam Example · Website inquiry · Status: new</p></div>
+              <div class="workflow-demo-controls"><button class="demo-run-button" type="button" data-demo-run="lead"><span data-i18n="runDemo">Run demo</span><span aria-hidden="true">↗</span></button><p class="workflow-demo-status" data-demo-status="lead" role="status" aria-live="polite" data-i18n="demoReady">Ready. Simulation only; no external services are contacted.</p></div>
+            </div>
+            <div class="showcase-card-content">
+              <span class="project-type" data-i18n="leadType">WORKFLOW AUTOMATION · DEMONSTRATION</span>
+              <h3 data-i18n="leadTitle">Lead Management Automation</h3>
+              <p class="showcase-summary" data-i18n="leadSummary">A clear route from first inquiry to timely follow-up.</p>
+              <div class="showcase-detail"><h4 data-i18n="problemLabel">Business problem</h4><p data-i18n="leadProblem">Leads can arrive across channels, making ownership and follow-up easy to lose track of.</p></div>
+              <div class="showcase-detail"><h4 data-i18n="solutionLabel">Proposed solution</h4><p data-i18n="leadSolution">Collect each inquiry, organize its details, notify the right person, and prompt a next step.</p></div>
+              <div class="showcase-tech"><h4 data-i18n="technologyLabel">Suggested technologies</h4><div class="showcase-tech-list"><span>Web form</span><span>CRM</span><span>Email/Slack</span><span>Webhooks</span></div></div>
+              <div class="showcase-benefit"><h4 data-i18n="benefitLabel">Potential benefits</h4><p data-i18n="leadBenefit">Clearer lead ownership, less manual sorting, and more dependable follow-up.</p></div>
+              <a class="button button-primary showcase-request" href="#contact" data-request-service="automation" data-request-message="leadRequest"><span data-i18n="requestSolution">Request this solution</span><span class="arrow">↗</span></a>
+            </div>
           </article>
         </div>
       </div>
@@ -218,7 +278,7 @@
     <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI Studio. <span data-i18n="rights">All good things reserved.</span></span><span><a href="#contact" data-i18n="privacyLink">Privacy</a><a href="#contact" data-i18n="termsLink">Terms</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
   </footer>
   <div class="floating-contact" role="group" aria-label="Contact us" data-i18n-aria-label="contactActions">
-    <a class="floating-contact-link floating-whatsapp" id="whatsapp-link" href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer">
+    <a class="floating-contact-link floating-whatsapp" id="whatsapp-link" href="https://wa.me/212694805732?text=Hello%2C%20I%27m%20interested%20in%20your%20AI%20automation%20services." target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.7 6L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.3 12-11.9 0-3.2-1.3-6.2-3.6-8.5ZM12.1 21.9a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.5 4.6Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.2-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.7 1.2 2.9c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4 0-.1-.2-.2-.5-.4Z"/></svg>
       <span data-i18n="whatsappButton">WhatsApp us</span>
     </a>

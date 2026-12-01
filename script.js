@@ -1,7 +1,13 @@
 const CONTACT_CONFIG = {
   formEndpoint: "https://formspree.io/f/xnpdklbw",
   email: "hello@example.com",
-  whatsappNumber: "15555550199"
+  whatsappNumber: "212694805732"
+};
+
+const whatsappMessages = {
+  en: "Hello, I'm interested in your AI automation services.",
+  fr: "Bonjour, je suis intéressé par vos services d'automatisation IA.",
+  ar: "مرحباً، أنا مهتم بخدمات الأتمتة والذكاء الاصطناعي الخاصة بكم."
 };
 
 const phonePickerTranslations = {
@@ -84,6 +90,27 @@ const translations = {
   }
 };
 
+const showcaseTranslations = {
+  en: {
+    showcaseEyebrow: "INTERACTIVE SOLUTION CONCEPTS", showcaseTitle: "Ideas made <span class=\"muted-heading\">interactive.</span>", showcaseNote: "Interactive concept demos with fictional sample data. These are not completed client projects.", showcaseCta: "Discuss a solution", demoBadge: "DEMO · FICTIONAL DATA", sampleDataLabel: "Fictional sample", problemLabel: "Business problem", solutionLabel: "Proposed solution", technologyLabel: "Suggested technologies", benefitLabel: "Potential benefits", runDemo: "Run demo", demoReady: "Ready. Sample data only; nothing is sent to external services.", demoWorking: "Simulating step {step} of 4…", demoDoneOrder: "Simulation complete: sample order logged and confirmation prepared. Nothing was sent.", demoDoneSupport: "Simulation complete: sample answer prepared and human handoff shown. No live AI is connected.", demoDoneLead: "Simulation complete: sample lead organized and follow-up prepared. No notification was sent.", requestSolution: "Request this solution",
+    orderWorkflowLabel: "Order workflow", orderStepOne: "Order form", orderStepTwo: "Google Sheets", orderStepThree: "Email alert", orderStepFour: "Customer confirmation", orderSample: "Order DEMO-1042 · Amina Example · 890 MAD", orderType: "E-COMMERCE · DEMONSTRATION", orderTitle: "E-commerce Order Automation", orderSummary: "An illustrative path from checkout to customer confirmation.", orderProblem: "Manual order entry can lead to slow updates and missed confirmations.", orderSolution: "Capture a new order, add it to a sheet, notify the team, then confirm it to the customer.", orderBenefit: "Less manual copying, quicker team visibility, and consistent order confirmations.", orderRequest: "I'm interested in the E-commerce Order Automation demonstration.",
+    supportWorkflowLabel: "Customer support flow", supportStepOne: "Customer question", supportStepTwo: "AI response", supportStepThree: "Language match", supportStepFour: "Human handoff", supportSample: "Demo visitor: “Where is my delivery?” · Example order only", supportType: "AI CUSTOMER SUPPORT · DEMONSTRATION", supportTitle: "AI Customer Support Chatbot", supportSummary: "A multilingual support concept with a clear path to a person.", supportProblem: "Repeated questions take time, while language gaps or complex requests need careful handling.", supportSolution: "Answer routine questions in the customer's language and route uncertain or sensitive cases to a human.", supportBenefit: "More consistent first responses, multilingual access, and a smoother human handoff.", supportRequest: "I'm interested in the AI Customer Support Chatbot demonstration.",
+    leadWorkflowLabel: "Lead management flow", leadStepOne: "Lead capture", leadStepTwo: "Data organized", leadStepThree: "Team notified", leadStepFour: "Follow-up", leadSample: "Sam Example · Website inquiry · Status: new", leadType: "WORKFLOW AUTOMATION · DEMONSTRATION", leadTitle: "Lead Management Automation", leadSummary: "A clear route from first inquiry to timely follow-up.", leadProblem: "Leads can arrive across channels, making ownership and follow-up easy to lose track of.", leadSolution: "Collect each inquiry, organize its details, notify the right person, and prompt a next step.", leadBenefit: "Clearer lead ownership, less manual sorting, and more dependable follow-up.", leadRequest: "I'm interested in the Lead Management Automation demonstration."
+  },
+  fr: {
+    showcaseEyebrow: "CONCEPTS DE SOLUTIONS INTERACTIFS", showcaseTitle: "Des idées <span class=\"muted-heading\">à explorer.</span>", showcaseNote: "Démonstrations interactives avec des données fictives. Il ne s'agit pas de projets clients réalisés.", showcaseCta: "Parlons d'une solution", demoBadge: "DÉMO · DONNÉES FICTIVES", sampleDataLabel: "Exemple fictif", problemLabel: "Problème métier", solutionLabel: "Solution proposée", technologyLabel: "Technologies suggérées", benefitLabel: "Bénéfices potentiels", runDemo: "Lancer la démo", demoReady: "Prêt. Données fictives uniquement ; aucun service externe n'est contacté.", demoWorking: "Simulation de l'étape {step} sur 4…", demoDoneOrder: "Simulation terminée : commande fictive enregistrée et confirmation préparée. Rien n'a été envoyé.", demoDoneSupport: "Simulation terminée : réponse fictive préparée et transfert humain illustré. Aucune IA réelle n'est connectée.", demoDoneLead: "Simulation terminée : prospect fictif organisé et suivi préparé. Aucune notification n'a été envoyée.", requestSolution: "Demander cette solution",
+    orderWorkflowLabel: "Flux de commande", orderStepOne: "Formulaire", orderStepTwo: "Google Sheets", orderStepThree: "Alerte e-mail", orderStepFour: "Confirmation client", orderSample: "Commande DEMO-1042 · Amina Exemple · 890 MAD", orderType: "E-COMMERCE · DÉMONSTRATION", orderTitle: "Automatisation des commandes e-commerce", orderSummary: "Un parcours illustratif du paiement à la confirmation client.", orderProblem: "La saisie manuelle peut ralentir les mises à jour et faire oublier des confirmations.", orderSolution: "Enregistrer la commande, l'ajouter à une feuille, prévenir l'équipe puis confirmer au client.", orderBenefit: "Moins de saisie répétitive, une meilleure visibilité pour l'équipe et des confirmations cohérentes.", orderRequest: "Je souhaite discuter de la démonstration d'automatisation des commandes e-commerce.",
+    supportWorkflowLabel: "Flux du service client", supportStepOne: "Question client", supportStepTwo: "Réponse IA", supportStepThree: "Langue adaptée", supportStepFour: "Relais humain", supportSample: "Visiteur démo : « Où est ma livraison ? » · Commande fictive", supportType: "SERVICE CLIENT IA · DÉMONSTRATION", supportTitle: "Chatbot IA de service client", supportSummary: "Un concept d'assistance multilingue avec un relais humain clair.", supportProblem: "Les questions récurrentes prennent du temps ; les demandes complexes ou les barrières linguistiques demandent de l'attention.", supportSolution: "Répondre aux questions courantes dans la langue du client et transmettre les cas incertains ou sensibles à une personne.", supportBenefit: "Des premières réponses plus cohérentes, une assistance multilingue et un relais humain plus fluide.", supportRequest: "Je souhaite discuter de la démonstration du chatbot IA de service client.",
+    leadWorkflowLabel: "Flux de gestion des prospects", leadStepOne: "Capture du prospect", leadStepTwo: "Données organisées", leadStepThree: "Équipe avertie", leadStepFour: "Relance", leadSample: "Sam Exemple · Demande du site · Statut : nouveau", leadType: "AUTOMATISATION DES FLUX · DÉMONSTRATION", leadTitle: "Automatisation de la gestion des prospects", leadSummary: "Un parcours clair du premier contact à la relance.", leadProblem: "Les demandes arrivent par plusieurs canaux, ce qui complique leur attribution et leur suivi.", leadSolution: "Collecter chaque demande, organiser ses informations, prévenir la bonne personne et suggérer une prochaine étape.", leadBenefit: "Une attribution plus claire, moins de tri manuel et un suivi plus régulier.", leadRequest: "Je souhaite discuter de la démonstration d'automatisation de la gestion des prospects."
+  },
+  ar: {
+    showcaseEyebrow: "نماذج تفاعلية للحلول", showcaseTitle: "أفكار <span class=\"muted-heading\">تفاعلية.</span>", showcaseNote: "عروض توضيحية تفاعلية ببيانات افتراضية. هذه ليست مشاريع منفذة لعملاء.", showcaseCta: "ناقش حلًا مناسبًا", demoBadge: "عرض توضيحي · بيانات افتراضية", sampleDataLabel: "مثال افتراضي", problemLabel: "التحدي التجاري", solutionLabel: "الحل المقترح", technologyLabel: "تقنيات مقترحة", benefitLabel: "فوائد محتملة", runDemo: "تشغيل العرض", demoReady: "جاهز. بيانات افتراضية فقط؛ لن يتم الاتصال بأي خدمات خارجية.", demoWorking: "محاكاة الخطوة {step} من 4…", demoDoneOrder: "اكتملت المحاكاة: تم تسجيل طلب افتراضي وتجهيز التأكيد. لم يتم إرسال أي شيء.", demoDoneSupport: "اكتملت المحاكاة: تم إعداد رد افتراضي وعرض التحويل إلى موظف. لا يوجد ذكاء اصطناعي مباشر متصل.", demoDoneLead: "اكتملت المحاكاة: تم تنظيم عميل افتراضي وتجهيز المتابعة. لم يتم إرسال أي إشعار.", requestSolution: "اطلب هذا الحل",
+    orderWorkflowLabel: "مسار الطلبات", orderStepOne: "نموذج الطلب", orderStepTwo: "جداول Google", orderStepThree: "تنبيه بالبريد", orderStepFour: "تأكيد للعميل", orderSample: "طلب DEMO-1042 · أمينة مثال · 890 درهمًا", orderType: "تجارة إلكترونية · عرض توضيحي", orderTitle: "أتمتة طلبات التجارة الإلكترونية", orderSummary: "مسار توضيحي من إتمام الطلب إلى تأكيده للعميل.", orderProblem: "قد تؤدي معالجة الطلبات يدويًا إلى تأخر التحديثات أو نسيان التأكيدات.", orderSolution: "تسجيل الطلب وإضافته إلى جدول، ثم تنبيه الفريق وإرسال تأكيد للعميل.", orderBenefit: "إدخال يدوي أقل، ووضوح أسرع للفريق، وتأكيدات متناسقة للطلبات.", orderRequest: "أرغب في مناقشة العرض التوضيحي لأتمتة طلبات التجارة الإلكترونية.",
+    supportWorkflowLabel: "مسار دعم العملاء", supportStepOne: "سؤال العميل", supportStepTwo: "رد ذكي", supportStepThree: "مطابقة اللغة", supportStepFour: "تحويل لموظف", supportSample: "زائر تجريبي: «أين طلبي؟» · طلب افتراضي فقط", supportType: "دعم عملاء ذكي · عرض توضيحي", supportTitle: "روبوت محادثة لدعم العملاء", supportSummary: "تصور لدعم متعدد اللغات مع تحويل واضح إلى موظف.", supportProblem: "تستهلك الأسئلة المتكررة الوقت، بينما تتطلب الطلبات المعقدة أو اختلافات اللغة عناية خاصة.", supportSolution: "الإجابة عن الأسئلة الشائعة بلغة العميل وتحويل الحالات غير الواضحة أو الحساسة إلى موظف.", supportBenefit: "ردود أولية أكثر اتساقًا، ودعم بلغات متعددة، وتحويل أسهل إلى الموظفين.", supportRequest: "أرغب في مناقشة العرض التوضيحي لروبوت دعم العملاء.",
+    leadWorkflowLabel: "مسار إدارة العملاء المحتملين", leadStepOne: "جمع بيانات العميل", leadStepTwo: "تنظيم البيانات", leadStepThree: "تنبيه الفريق", leadStepFour: "المتابعة", leadSample: "سامي مثال · استفسار من الموقع · الحالة: جديد", leadType: "أتمتة سير العمل · عرض توضيحي", leadTitle: "أتمتة إدارة العملاء المحتملين", leadSummary: "مسار واضح من أول استفسار إلى المتابعة في الوقت المناسب.", leadProblem: "قد تصل الاستفسارات عبر قنوات متعددة، مما يصعّب معرفة المسؤول ومتابعة كل عميل.", leadSolution: "جمع كل استفسار وتنظيم بياناته وإشعار الشخص المناسب واقتراح الخطوة التالية.", leadBenefit: "وضوح أكبر في مسؤولية العملاء، وفرز يدوي أقل، ومتابعة أكثر انتظامًا.", leadRequest: "أرغب في مناقشة العرض التوضيحي لأتمتة إدارة العملاء المحتملين."
+  }
+};
+
 const languageSelect = document.querySelector("#language-select");
 const translatableNodes = document.querySelectorAll("[data-i18n]");
 const placeholders = document.querySelectorAll("[data-i18n-placeholder]");
@@ -118,10 +145,14 @@ phoneInput.addEventListener("input", clearPhoneValidation);
 phoneInput.addEventListener("countrychange", clearPhoneValidation);
 
 function setLanguage(language) {
-  const dictionary = translations[language] || translations.en;
+  const dictionary = {
+    ...(translations[language] || translations.en),
+    ...(showcaseTranslations[language] || showcaseTranslations.en)
+  };
   document.documentElement.lang = language;
   document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
   document.body.classList.toggle("rtl", language === "ar");
+  updateWhatsAppLink(language);
   translatableNodes.forEach((node) => {
     const text = dictionary[node.dataset.i18n];
     if (text !== undefined) node.innerHTML = text;
@@ -142,6 +173,14 @@ function setLanguage(language) {
   try { localStorage.setItem("automate-ai-language", language); } catch (error) { /* Language preference is optional when storage is unavailable. */ }
 }
 
+function updateWhatsAppLink(language) {
+  const message = whatsappMessages[language] || whatsappMessages.en;
+  const href = `https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
+    link.href = href;
+  });
+}
+
 let savedLanguage = "en";
 try {
   const storedLanguage = localStorage.getItem("automate-ai-language");
@@ -159,13 +198,96 @@ languageSelect.addEventListener("change", (event) => {
 
 const contactEmailLink = document.querySelector("#contact-email-link");
 const floatingEmailLink = document.querySelector("#floating-email-link");
-const whatsappLink = document.querySelector("#whatsapp-link");
 const contactForm = document.querySelector("#contact-form");
 contactEmailLink.href = `mailto:${CONTACT_CONFIG.email}`;
 contactEmailLink.textContent = `${CONTACT_CONFIG.email} ↗`;
 floatingEmailLink.href = `mailto:${CONTACT_CONFIG.email}`;
-whatsappLink.href = `https://wa.me/${CONTACT_CONFIG.whatsappNumber}`;
 contactForm.action = CONTACT_CONFIG.formEndpoint;
+
+const floatingContact = document.querySelector(".floating-contact");
+let floatingContactCheckPending = false;
+
+function updateFloatingContactVisibility() {
+  const dockRect = floatingContact.getBoundingClientRect();
+  const clearance = 8;
+  const interactiveElements = document.querySelectorAll(
+    "[data-demo-card], .service-card, .process-step, .testimonial-card, .contact-form, .footer-newsletter, .contact-direct, .iti__dropdown-content, .iti__country-list, a[href], button, input, select, textarea, [tabindex]:not([tabindex='-1']), [contenteditable='true']"
+  );
+  const overlapsInteractiveElement = Array.from(interactiveElements).some((element) => {
+    if (floatingContact.contains(element) || !element.getClientRects().length) return false;
+    const style = window.getComputedStyle(element);
+    if (style.visibility === "hidden" || style.display === "none") return false;
+    const rect = element.getBoundingClientRect();
+    if (!rect.width || !rect.height) return false;
+    return dockRect.left < rect.right + clearance
+      && dockRect.right + clearance > rect.left
+      && dockRect.top < rect.bottom + clearance
+      && dockRect.bottom + clearance > rect.top;
+  });
+
+  floatingContact.classList.toggle("is-obstructed", overlapsInteractiveElement);
+  floatingContact.setAttribute("aria-hidden", String(overlapsInteractiveElement));
+  floatingContact.toggleAttribute("inert", overlapsInteractiveElement);
+  floatingContact.querySelectorAll("a").forEach((link) => {
+    if (overlapsInteractiveElement) link.setAttribute("tabindex", "-1");
+    else link.removeAttribute("tabindex");
+  });
+  if (overlapsInteractiveElement && floatingContact.contains(document.activeElement)) {
+    document.activeElement.blur();
+  }
+}
+
+function scheduleFloatingContactCheck() {
+  if (floatingContactCheckPending) return;
+  floatingContactCheckPending = true;
+  window.requestAnimationFrame(() => {
+    floatingContactCheckPending = false;
+    updateFloatingContactVisibility();
+  });
+}
+
+window.addEventListener("scroll", scheduleFloatingContactCheck, { passive: true });
+window.addEventListener("resize", scheduleFloatingContactCheck);
+languageSelect.addEventListener("change", scheduleFloatingContactCheck);
+document.addEventListener("click", scheduleFloatingContactCheck, true);
+scheduleFloatingContactCheck();
+
+document.querySelectorAll("[data-request-service]").forEach((link) => {
+  link.addEventListener("click", () => {
+    const language = languageSelect.value;
+    const dictionary = showcaseTranslations[language] || showcaseTranslations.en;
+    contactForm.querySelector('[name="service"]').value = link.dataset.requestService;
+    contactForm.querySelector('[name="message"]').value = dictionary[link.dataset.requestMessage];
+  });
+});
+
+document.querySelectorAll("[data-demo-run]").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const card = button.closest("[data-demo-card]");
+    const status = card.querySelector(`[data-demo-status="${button.dataset.demoRun}"]`);
+    const steps = Array.from(card.querySelectorAll(".workflow-step"));
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const completionKey = `demoDone${button.dataset.demoRun.charAt(0).toUpperCase()}${button.dataset.demoRun.slice(1)}`;
+
+    button.disabled = true;
+    button.setAttribute("aria-busy", "true");
+    steps.forEach((step) => step.classList.remove("is-active", "is-complete"));
+
+    for (let index = 0; index < steps.length; index += 1) {
+      const dictionary = showcaseTranslations[languageSelect.value] || showcaseTranslations.en;
+      steps[index].classList.add("is-active");
+      status.textContent = dictionary.demoWorking.replace("{step}", String(index + 1));
+      await new Promise((resolve) => window.setTimeout(resolve, reducedMotion ? 0 : 360));
+      steps[index].classList.remove("is-active");
+      steps[index].classList.add("is-complete");
+    }
+
+    const dictionary = showcaseTranslations[languageSelect.value] || showcaseTranslations.en;
+    status.textContent = dictionary[completionKey];
+    button.disabled = false;
+    button.removeAttribute("aria-busy");
+  });
+});
 
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
