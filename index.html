@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
   <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -165,13 +167,14 @@
 
     <section class="contact-section" id="contact">
       <div class="container contact-inner">
-        <div class="contact-copy"><div class="eyebrow"><span class="status-dot"></span><span data-i18n="contactEyebrow">YOUR NEXT CHAPTER STARTS HERE</span></div><h2 data-i18n="contactTitle">Ready to make<br>work <span class="gradient-text">work better?</span></h2><p data-i18n="contactText">Tell us what's on your mind. No pitch deck required—just a good conversation about what could be.</p><div class="contact-direct"><span class="mail-icon">✉</span><span><small data-i18n="preferEmail">Prefer email?</small><a href="mailto:hello@automateai.studio">hello@automateai.studio ↗</a></span></div><div class="contact-note"><span>✦</span><span data-i18n="contactNote">Thoughtful ideas, zero pressure. We usually reply within one business day.</span></div></div>
-        <form class="contact-form" id="contact-form">
+        <div class="contact-copy"><div class="eyebrow"><span class="status-dot"></span><span data-i18n="contactEyebrow">YOUR NEXT CHAPTER STARTS HERE</span></div><h2 data-i18n="contactTitle">Ready to make<br>work <span class="gradient-text">work better?</span></h2><p data-i18n="contactText">Tell us what's on your mind. No pitch deck required—just a good conversation about what could be.</p><div class="contact-direct"><span class="mail-icon">✉</span><span><small data-i18n="preferEmail">Prefer email?</small><a id="contact-email-link" href="mailto:hello@example.com">hello@example.com ↗</a></span></div><div class="contact-note"><span>✦</span><span data-i18n="contactNote">Thoughtful ideas, zero pressure. We usually reply within one business day.</span></div></div>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xnpdklbw" method="post">
           <div class="form-heading"><span data-i18n="formTitle">Let's start with hello.</span><span class="form-sparkle">✧</span></div>
           <div class="form-row"><label><span data-i18n="nameLabel">Your name</span><input type="text" name="name" autocomplete="name" required data-i18n-placeholder="namePlaceholder" placeholder="How should we call you?"></label><label><span data-i18n="emailLabel">Email address</span><input type="email" name="email" autocomplete="email" required data-i18n-placeholder="emailPlaceholder" placeholder="you@company.com"></label></div>
           <label><span data-i18n="serviceLabel">What can we help with?</span><select name="service" required><option value="" data-i18n="servicePlaceholder">Choose a service</option><option value="automation" data-i18n="optionAutomation">AI automation</option><option value="chatbots" data-i18n="optionChatbots">AI chatbots</option><option value="web" data-i18n="optionWeb">Web development</option><option value="other" data-i18n="optionOther">Something else</option></select></label>
+          <label><span data-i18n="phoneLabel">Phone number</span><input id="phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint"><small class="phone-hint" id="phone-hint" data-i18n="phoneHint">Choose a country and enter your number. Morocco (+212) is selected by default.</small></label>
           <label><span data-i18n="messageLabel">A little about your project</span><textarea name="message" rows="3" required data-i18n-placeholder="messagePlaceholder" placeholder="What's taking up your time, or keeping you curious?"></textarea></label>
-          <button class="button button-primary submit-button" type="submit"><span data-i18n="sendMessage">Send us a message</span><span class="arrow">↗</span></button>
+          <button class="button button-primary submit-button" type="submit"><span id="submit-label" data-i18n="sendMessage">Send us a message</span><span class="button-spinner" aria-hidden="true"></span><span class="arrow">↗</span></button>
           <p class="form-privacy"><span>⌑</span><span data-i18n="formPrivacy">Your details stay between us. Always.</span></p>
           <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
         </form>
@@ -183,6 +186,16 @@
     <div class="container footer-main"><div class="footer-brand"><a href="#top" class="brand"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>automate<span class="brand-ai">.ai</span></span></a><p data-i18n="footerTagline">Intelligent by nature.<br>Human by design.</p><div class="social-links"><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="X social">𝕏</a></div></div><div class="footer-column"><b data-i18n="footerExplore">EXPLORE</b><a href="#services" data-i18n="navServices">Services</a><a href="#work" data-i18n="navWork">Our work</a><a href="#process" data-i18n="navProcess">How it works</a><a href="#about" data-i18n="navAbout">About us</a></div><div class="footer-column"><b data-i18n="footerServices">WHAT WE DO</b><a href="#services" data-i18n="serviceOneTitle">AI Automation</a><a href="#services" data-i18n="serviceTwoTitle">AI Chatbots</a><a href="#services" data-i18n="serviceThreeTitle">Web Development</a></div><div class="footer-newsletter"><b data-i18n="newsletterTitle">A little more possibility.</b><p data-i18n="newsletterText">Occasional ideas for a smarter way to work. No noise.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email" data-i18n="emailLabel">Email address</label><input id="newsletter-email" type="email" required data-i18n-placeholder="newsletterPlaceholder" placeholder="Your email address"><button aria-label="Subscribe" type="submit">↗</button></form><span class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></span></div></div>
     <div class="container footer-bottom"><span>© <span id="year"></span> Automate AI Studio. <span data-i18n="rights">All good things reserved.</span></span><span><a href="#contact" data-i18n="privacyLink">Privacy</a><a href="#contact" data-i18n="termsLink">Terms</a><a href="#top" class="back-top"><span data-i18n="backTop">Back to top</span> ↑</a></span></div>
   </footer>
+  <div class="floating-contact" role="group" aria-label="Contact us" data-i18n-aria-label="contactActions">
+    <a class="floating-contact-link floating-whatsapp" id="whatsapp-link" href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.7 6L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.3 12-11.9 0-3.2-1.3-6.2-3.6-8.5ZM12.1 21.9a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.5 4.6Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.2-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.7 1.2 2.9c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4 0-.1-.2-.2-.5-.4Z"/></svg>
+      <span data-i18n="whatsappButton">WhatsApp us</span>
+    </a>
+    <a class="floating-contact-link floating-email" id="floating-email-link" href="mailto:hello@example.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 7.1L3.4 6.8a.6.6 0 0 0-.4.6v.2l9 5.7 9-5.7v-.2a.6.6 0 0 0-.4-.6L12 12.1Z"/></svg>
+      <span data-i18n="emailButton">Email us</span>
+    </a>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
